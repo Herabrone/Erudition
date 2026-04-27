@@ -19,7 +19,7 @@ export const PageShell = forwardRef<HTMLDivElement, PageShellProps>(
         {...rest}
       >
         {withChrome && <Navbar />}
-        <main className="flex-1 relative">{children}</main>
+        <div className="flex-1 relative pt-16">{children}</div>
         {withChrome && <Footer />}
       </div>
     )
