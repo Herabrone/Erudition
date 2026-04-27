@@ -3,6 +3,7 @@ import { PageShell } from '@/components/layout/PageShell'
 import { PageTransition } from '@/components/layout/PageTransition'
 import { HomePage } from '@/pages/HomePage'
 import { DiscoverPage } from '@/pages/DiscoverPage'
+import { PostDetailPage } from '@/pages/PostDetailPage'
 import { LearnPage } from '@/pages/LearnPage'
 import { PlayPage } from '@/pages/PlayPage'
 import { AboutPage } from '@/pages/AboutPage'
@@ -36,6 +37,7 @@ export const router = createBrowserRouter([
     children: [
       { path: '/', element: <HomePage /> },
       { path: '/discover', element: <DiscoverPage /> },
+      { path: '/discover/:slug', element: <PostDetailPage /> },
       { path: '/learn', element: <LearnPage /> },
       { path: '/play', element: <PlayPage /> },
       { path: '/about', element: <AboutPage /> },

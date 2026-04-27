@@ -18,7 +18,7 @@
     "astronomy-engine": "^2.1.19",
     "clsx": "^2.1.1",
     "date-fns": "^3.6.0",
-    "gray-matter": "^4.0.3",
+    "front-matter": "^4.0.2",
     "gsap": "^3.12.5",
     "lenis": "^1.1.13",
     "lucide-react": "^0.453.0",
